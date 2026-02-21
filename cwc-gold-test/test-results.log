@@ -1,0 +1,419 @@
+bun test v1.3.6 (d530ed99)
+
+tests/unit/test.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/context/context-manager.js' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/unit/test.test.ts'
+-------------------------------
+
+
+tests/unit/test-architect.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/optimization/tool-pruner.js' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/unit/test-architect.test.ts'
+-------------------------------
+
+
+tests/unit/test-builder.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module '../src/agents/builder' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/unit/test-builder.test.ts'
+-------------------------------
+
+
+tests/unit/test-orchestrator.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './auto-switch-orchestrator' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/unit/test-orchestrator.test.ts'
+-------------------------------
+
+
+tests/unit/test-resource-watchdog.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/execution/resource-watchdog.js' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/unit/test-resource-watchdog.test.ts'
+-------------------------------
+
+
+tests/unit/test-plan-converter.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module '../src/parsers/plan-converter' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/unit/test-plan-converter.test.ts'
+-------------------------------
+
+
+tests/unit/test-safety.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/safety/safety-guardrail' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/unit/test-safety.test.ts'
+-------------------------------
+
+
+tests/approval/test-phase3-approval-context.test.ts:
+(pass) Phase 3: Tool-Aware Approval Context > Risk Indicator Generation > should generate green indicator for official tools [1.00ms]
+(pass) Phase 3: Tool-Aware Approval Context > Risk Indicator Generation > should generate yellow indicator for community tools
+(pass) Phase 3: Tool-Aware Approval Context > Risk Indicator Generation > should generate red indicator for unknown tools
+(pass) Phase 3: Tool-Aware Approval Context > Risk Indicator Generation > should generate red indicator for tools without source
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Display in Approval Prompts > should include tool name in approval context
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Display in Approval Prompts > should include tool category in approval context
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Display in Approval Prompts > should include tool scope in approval context
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Display in Approval Prompts > should include tool languages in approval context [1.00ms]
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Display in Approval Prompts > should include tool resources in approval context
+(pass) Phase 3: Tool-Aware Approval Context > Approval Prompt Formatting > should format violation box with tool context header
+(pass) Phase 3: Tool-Aware Approval Context > Approval Prompt Formatting > should display risk indicator before tool name
+(pass) Phase 3: Tool-Aware Approval Context > Approval Prompt Formatting > should display yellow indicator for community tools
+(pass) Phase 3: Tool-Aware Approval Context > Approval Prompt Formatting > should display red indicator for unknown tools
+(pass) Phase 3: Tool-Aware Approval Context > Approval Prompt Formatting > should include scope information in formatted output
+(pass) Phase 3: Tool-Aware Approval Context > Approval Prompt Formatting > should include language information in formatted output
+(pass) Phase 3: Tool-Aware Approval Context > Approval Prompt Formatting > should include resource profile in formatted output
+(pass) Phase 3: Tool-Aware Approval Context > Approval Context Consolidation > should consolidate violation and tool metadata
+(pass) Phase 3: Tool-Aware Approval Context > Approval Context Consolidation > should include step ID in context for audit trail
+(pass) Phase 3: Tool-Aware Approval Context > Approval Context Consolidation > should include matched content for review
+(pass) Phase 3: Tool-Aware Approval Context > Approval Context Consolidation > should handle optional tool metadata [1.00ms]
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Presentation > should present tool name clearly
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Presentation > should present category with context
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Presentation > should present scope as human-readable
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Presentation > should present language list
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Presentation > should present resources as readable format
+(pass) Phase 3: Tool-Aware Approval Context > Tool Context Presentation > should handle missing optional fields
+(pass) Phase 3: Tool-Aware Approval Context > Tool Metadata Enrichment > should add risk level to tool metadata
+(pass) Phase 3: Tool-Aware Approval Context > Tool Metadata Enrichment > should add formatted name for display
+(pass) Phase 3: Tool-Aware Approval Context > Tool Metadata Enrichment > should preserve original metadata
+(pass) Phase 3: Tool-Aware Approval Context > User Interaction Context > should provide clear violation summary for user decision
+(pass) Phase 3: Tool-Aware Approval Context > User Interaction Context > should provide tool context for informed decisions
+(pass) Phase 3: Tool-Aware Approval Context > User Interaction Context > should suggest action based on severity and tool
+
+tests/integration/test-phase6c-cli-integration.test.ts:
+(pass) Phase 6c: CLI Integration > Flag Parsing > should parse --plan flag [175.00ms]
+(pass) Phase 6c: CLI Integration > Flag Parsing > should parse --auto-switch flag [168.00ms]
+(pass) Phase 6c: CLI Integration > Flag Parsing > should parse --auto-approve flag [169.00ms]
+(pass) Phase 6c: CLI Integration > Flag Parsing > should parse --execute-only flag [169.00ms]
+(pass) Phase 6c: CLI Integration > Flag Parsing > should parse --no-steering flag [170.00ms]
+(pass) Phase 6c: CLI Integration > Usage Documentation > should show Phase 6c examples in help [171.00ms]
+(pass) Phase 6c: CLI Integration > Usage Documentation > should include orchestrator examples [168.00ms]
+(pass) Phase 6c: CLI Integration > Input Detection > should detect .yaml files as file paths [183.00ms]
+(pass) Phase 6c: CLI Integration > Input Detection > should detect .yml files as file paths
+(pass) Phase 6c: CLI Integration > Input Detection > should detect ./ paths as file paths
+(pass) Phase 6c: CLI Integration > Input Detection > should detect ../ paths as file paths [1.00ms]
+(pass) Phase 6c: CLI Integration > Input Detection > should detect / paths as file paths
+(pass) Phase 6c: CLI Integration > Input Detection > should treat other inputs as prompt strings [169.00ms]
+(pass) Phase 6c: CLI Integration > Backward Compatibility > should still support traditional workflow files [180.00ms]
+(pass) Phase 6c: CLI Integration > Backward Compatibility > should preserve existing flags (--timeout, --retries, etc.) [181.00ms]
+(pass) Phase 6c: CLI Integration > Backward Compatibility > should support --step-mode with traditional workflows [180.00ms]
+(pass) Phase 6c: CLI Integration > Backward Compatibility > should support --allow-main-push with traditional workflows [183.00ms]
+(pass) Phase 6c: CLI Integration > Mode Routing > should require --plan for prompt strings [169.00ms]
+(pass) Phase 6c: CLI Integration > Mode Routing > should route to orchestrator with --plan flag [189.00ms]
+(pass) Phase 6c: CLI Integration > Mode Routing > should route to traditional execution for workflow files [179.00ms]
+(pass) Phase 6c: CLI Integration > Error Handling > should error when no input is provided [170.00ms]
+(pass) Phase 6c: CLI Integration > Error Handling > should error when workflow file not found [173.00ms]
+(pass) Phase 6c: CLI Integration > Error Handling > should handle unknown flags gracefully [170.00ms]
+(pass) Phase 6c: CLI Integration > Orchestrator Flag Combinations > should allow --plan alone [188.00ms]
+(pass) Phase 6c: CLI Integration > Orchestrator Flag Combinations > should allow --plan with --auto-switch
+(pass) Phase 6c: CLI Integration > Orchestrator Flag Combinations > should allow --plan with --auto-approve [1.00ms]
+(pass) Phase 6c: CLI Integration > Orchestrator Flag Combinations > should allow --plan with --no-steering
+(pass) Phase 6c: CLI Integration > Orchestrator Flag Combinations > should allow all Phase 6c flags together [1.00ms]
+(pass) Phase 6c: CLI Integration > Argument Preservation > should preserve --timeout in orchestrator mode
+(pass) Phase 6c: CLI Integration > Argument Preservation > should preserve --retries in orchestrator mode [1.00ms]
+(pass) Phase 6c: CLI Integration > Argument Preservation > should preserve --no-fail-fast in orchestrator mode
+
+tests/integration/test-phase6b-integration.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module '../src/parsers/plan-converter' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/test-phase6b-integration.test.ts'
+-------------------------------
+
+
+tests/integration/test-phase3-integration.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/execution/condition-evaluator.js' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/test-phase3-integration.test.ts'
+-------------------------------
+
+
+tests/integration/test-phase6c-orchestrator-e2e.test.ts:
+Resolving dependencies
+Resolved, downloaded and extracted [64]
+Saved lockfile
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/seginusalpha/Desktop/Github' imported from /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:859:10)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:3744)
+    at resolveDirectory (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:4243)
+    at resolveTsPaths (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:4984)
+    at resolve (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:5361)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/seginusalpha/Desktop/Github'
+}
+
+Node.js v22.20.0
+ 5 | describe('Phase 6c: Orchestrator End-to-End', () => {
+ 6 |   describe('CLI to Orchestrator Flow', () => {
+ 7 |     it('should recognize --plan flag for planning mode', () => {
+ 8 |       // Verify that --plan flag is recognized
+ 9 |       const cliPath = join(import.meta.dir, 'src/cli.ts');
+10 |       const output = execSync(`cd "${import.meta.dir}" && bunx tsx ${cliPath} --help`, { encoding: 'utf8' });
+                          ^
+error: Command failed: cd "/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration" && bunx tsx /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/src/cli.ts --help
+Resolving dependencies
+Resolved, downloaded and extracted [64]
+Saved lockfile
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/seginusalpha/Desktop/Github' imported from /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:859:10)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:3744)
+    at resolveDirectory (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:4243)
+    at resolveTsPaths (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:4984)
+    at resolve (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832480:2:5361)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/seginusalpha/Desktop/Github'
+}
+
+Node.js v22.20.0
+
+      at execSync (node:child_process:280:14)
+      at <anonymous> (/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/test-phase6c-orchestrator-e2e.test.ts:10:22)
+(fail) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should recognize --plan flag for planning mode [4015.93ms]
+Resolving dependencies
+Resolved, downloaded and extracted [2]
+Saved lockfile
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/seginusalpha/Desktop/Github' imported from /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:859:10)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:3744)
+    at resolveDirectory (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:4243)
+    at resolveTsPaths (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:4984)
+    at resolve (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:5361)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/seginusalpha/Desktop/Github'
+}
+
+Node.js v22.20.0
+11 |       expect(output).toContain('--plan');
+12 |     });
+13 | 
+14 |     it('should recognize --auto-switch flag', () => {
+15 |       const cliPath = join(import.meta.dir, 'src/cli.ts');
+16 |       const output = execSync(`cd "${import.meta.dir}" && bunx tsx ${cliPath} --help`, { encoding: 'utf8' });
+                          ^
+error: Command failed: cd "/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration" && bunx tsx /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/src/cli.ts --help
+Resolving dependencies
+Resolved, downloaded and extracted [2]
+Saved lockfile
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/seginusalpha/Desktop/Github' imported from /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:859:10)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:3744)
+    at resolveDirectory (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:4243)
+    at resolveTsPaths (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:4984)
+    at resolve (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453832839:2:5361)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/seginusalpha/Desktop/Github'
+}
+
+Node.js v22.20.0
+
+      at execSync (node:child_process:280:14)
+      at <anonymous> (/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/test-phase6c-orchestrator-e2e.test.ts:16:22)
+(fail) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should recognize --auto-switch flag [351.99ms]
+Resolving dependencies
+Resolved, downloaded and extracted [2]
+Saved lockfile
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/seginusalpha/Desktop/Github' imported from /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:859:10)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:3744)
+    at resolveDirectory (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:4243)
+    at resolveTsPaths (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:4984)
+    at resolve (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:5361)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/seginusalpha/Desktop/Github'
+}
+
+Node.js v22.20.0
+17 |       expect(output).toContain('--auto-switch');
+18 |     });
+19 | 
+20 |     it('should recognize --auto-approve flag', () => {
+21 |       const cliPath = join(import.meta.dir, 'src/cli.ts');
+22 |       const output = execSync(`cd "${import.meta.dir}" && bunx tsx ${cliPath} --help`, { encoding: 'utf8' });
+                          ^
+error: Command failed: cd "/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration" && bunx tsx /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/src/cli.ts --help
+Resolving dependencies
+Resolved, downloaded and extracted [2]
+Saved lockfile
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/seginusalpha/Desktop/Github' imported from /home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:859:10)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:3744)
+    at resolveDirectory (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:4243)
+    at resolveTsPaths (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:4984)
+    at resolve (file:///tmp/bunx-1000-tsx@latest/node_modules/tsx/dist/esm/index.mjs?1770453833325:2:5361)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/seginusalpha/Desktop/Github'
+}
+
+Node.js v22.20.0
+
+      at execSync (node:child_process:280:14)
+      at <anonymous> (/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/test-phase6c-orchestrator-e2e.test.ts:22:22)
+(fail) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should recognize --auto-approve flag [494.99ms]
+(pass) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should route file input through orchestrator when flag present [1.00ms]
+(pass) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should route prompt input through orchestrator when flag present
+(pass) Phase 6c: Orchestrator End-to-End > Bridge Adapter Integration > should import bridge adapter without errors
+(pass) Phase 6c: Orchestrator End-to-End > Bridge Adapter Integration > should convert BuilderAgent result to ExecutionReport
+(pass) Phase 6c: Orchestrator End-to-End > Bridge Adapter Integration > should map step IDs correctly in conversion
+(pass) Phase 6c: Orchestrator End-to-End > Bridge Adapter Integration > should include audit trail in converted result
+(pass) Phase 6c: Orchestrator End-to-End > Bridge Adapter Integration > should handle missing steps gracefully
+(pass) Phase 6c: Orchestrator End-to-End > Execution Modes > should support AUTO_SWITCH mode (hybrid planning + execution)
+(pass) Phase 6c: Orchestrator End-to-End > Execution Modes > should support PLAN_ONLY mode
+(pass) Phase 6c: Orchestrator End-to-End > Execution Modes > should support AUTO_EXECUTE mode with auto-approval
+(pass) Phase 6c: Orchestrator End-to-End > Execution Modes > should support TRADITIONAL mode (default)
+(pass) Phase 6c: Orchestrator End-to-End > Execution Modes > should handle mode transitions correctly
+(pass) Phase 6c: Orchestrator End-to-End > Error Handling & Recovery > should handle planning phase failures gracefully
+(pass) Phase 6c: Orchestrator End-to-End > Error Handling & Recovery > should handle conversion phase failures gracefully
+(pass) Phase 6c: Orchestrator End-to-End > Error Handling & Recovery > should handle execution phase failures gracefully
+(pass) Phase 6c: Orchestrator End-to-End > Error Handling & Recovery > should respect failFast option during execution
+(pass) Phase 6c: Orchestrator End-to-End > Error Handling & Recovery > should continue on errors when failFast=false
+(pass) Phase 6c: Orchestrator End-to-End > Error Handling & Recovery > should provide recovery context on failure
+(pass) Phase 6c: Orchestrator End-to-End > Backward Compatibility > should execute traditional workflows unchanged
+(pass) Phase 6c: Orchestrator End-to-End > Backward Compatibility > should preserve existing CLI flags
+(pass) Phase 6c: Orchestrator End-to-End > Backward Compatibility > should not break existing workflow files
+(pass) Phase 6c: Orchestrator End-to-End > Backward Compatibility > should maintain variable scope across modes
+(pass) Phase 6c: Orchestrator End-to-End > Backward Compatibility > should preserve error messages and reporting
+(pass) Phase 6c: Orchestrator End-to-End > Backward Compatibility > should maintain performance for traditional workflows
+(pass) Phase 6c: Orchestrator End-to-End > Performance & Resource Management > should lazy load bridge adapter only when needed
+(pass) Phase 6c: Orchestrator End-to-End > Performance & Resource Management > should lazy load Phase 6 services only when needed
+(pass) Phase 6c: Orchestrator End-to-End > Performance & Resource Management > should respect timeout configuration
+(pass) Phase 6c: Orchestrator End-to-End > Performance & Resource Management > should handle long-running executions
+(pass) Phase 6c: Orchestrator End-to-End > Performance & Resource Management > should manage memory for large workflows
+(pass) Phase 6c: Orchestrator End-to-End > Performance & Resource Management > should throttle concurrent operations
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should preserve workflow output throughout execution
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should maintain variable scope across steps
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should preserve step results in correct order
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should merge audit trails correctly
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should collect all step outputs
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should maintain data consistency in bridge context [1.00ms]
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should handle circular references safely
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should preserve metadata during conversion
+(pass) Phase 6c: Orchestrator End-to-End > Data Flow Integrity > should correctly timestamp all events
+(pass) Phase 6c: Orchestrator End-to-End > Integration Test Suites > should run all Phase 6c engine tests
+(pass) Phase 6c: Orchestrator End-to-End > Integration Test Suites > should run all Phase 6c CLI tests
+(pass) Phase 6c: Orchestrator End-to-End > Integration Test Suites > should run all backward compatibility tests
+(pass) Phase 6c: Orchestrator End-to-End > Integration Test Suites > should have 100% test pass rate
+(pass) Phase 6c: Orchestrator End-to-End > Integration Test Suites > should generate test coverage report
+
+tests/integration/test-phase5-integration.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/interactive/steering-handler' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/test-phase5-integration.test.ts'
+-------------------------------
+
+
+tests/integration/test-phase6c-engine-integration.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/engine/orchestration-bridge.js' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/integration/test-phase6c-engine-integration.test.ts'
+-------------------------------
+
+
+tests/integration/test-phase6-architect.test.ts:
+(pass) Phase 6: Architect-Builder Pattern > Step 1: Architect Planning with Lightweight Index > should generate structured plan with Haiku (lightweight) [1.00ms]
+(pass) Phase 6: Architect-Builder Pattern > Step 1: Architect Planning with Lightweight Index > should include reasoning for each step
+(pass) Phase 6: Architect-Builder Pattern > Step 1: Architect Planning with Lightweight Index > should estimate token usage < 500 (90% reduction)
+(pass) Phase 6: Architect-Builder Pattern > Step 2: Steering Gate Pauses Before Execution > should pause at steering gate when plan is generated
+(pass) Phase 6: Architect-Builder Pattern > Step 2: Steering Gate Pauses Before Execution > should display plan steps in approval prompt
+(pass) Phase 6: Architect-Builder Pattern > Step 2: Steering Gate Pauses Before Execution > should not execute until user approves
+(pass) Phase 6: Architect-Builder Pattern > Step 2: Steering Gate Pauses Before Execution > should allow user to modify plan before approval
+(pass) Phase 6: Architect-Builder Pattern > Step 3: Plan Conversion to Workflow Steps > should convert plan to executable workflow steps
+(pass) Phase 6: Architect-Builder Pattern > Step 3: Plan Conversion to Workflow Steps > should preserve tool metadata in conversion
+(pass) Phase 6: Architect-Builder Pattern > Step 4: Token Audit & Tool Pruning > should prune tools before planning (90% reduction)
+(pass) Phase 6: Architect-Builder Pattern > Step 4: Token Audit & Tool Pruning > should verify only lightweight index sent to Architect
+(pass) Phase 6: Architect-Builder Pattern > Step 4: Token Audit & Tool Pruning > should log token usage for audit
+(pass) Phase 6: Architect-Builder Pattern > Step 5: Model Routing (Haiku → Sonnet) > should use Haiku for planning phase
+(pass) Phase 6: Architect-Builder Pattern > Step 5: Model Routing (Haiku → Sonnet) > should use Sonnet for execution phase
+(pass) Phase 6: Architect-Builder Pattern > Step 5: Model Routing (Haiku → Sonnet) > should calculate cost difference (60%+ savings)
+(pass) Phase 6: Architect-Builder Pattern > Step 6: Safety & User Control > should require explicit approval before execution
+(pass) Phase 6: Architect-Builder Pattern > Step 6: Safety & User Control > should allow user to deny plan
+(pass) Phase 6: Architect-Builder Pattern > Step 6: Safety & User Control > should log all steering decisions
+(pass) Phase 6: Architect-Builder Pattern > Integration: Full E2E Architect-Builder Flow > should complete full workflow: plan → approve → execute
+(pass) Phase 6: Architect-Builder Pattern > Integration: Full E2E Architect-Builder Flow > should prove cost savings: 62% vs Sonnet-only
+(pass) Phase 6: Architect-Builder Pattern > Integration: Full E2E Architect-Builder Flow > should verify phase breakdown
+(pass) Phase 6: Architect-Builder Pattern > Integration: Full E2E Architect-Builder Flow > should generate audit trail with complete context
+
+tests/e2e/test-interactive.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './src/interactive/prompt-handler' from '/home/seginusalpha/Desktop/Github Copilot Hackathon CLI/tests/e2e/test-interactive.test.ts'
+-------------------------------
+
+
+15 tests failed:
+(fail) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should recognize --plan flag for planning mode [4015.93ms]
+(fail) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should recognize --auto-switch flag [351.99ms]
+(fail) Phase 6c: Orchestrator End-to-End > CLI to Orchestrator Flow > should recognize --auto-approve flag [494.99ms]
+
+ 129 pass
+ 15 fail
+ 12 errors
+ 181 expect() calls
+Ran 144 tests across 16 files. [8.44s]

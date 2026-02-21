@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.bun/
+
+# Build Output
+dist/
+build/
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# CWC Local Data
+.cwc/
+.data/
+workflow-executions/
+
+
+# Temporary / Test Artifacts
+test-results/
+coverage/
+.nyc_output/
